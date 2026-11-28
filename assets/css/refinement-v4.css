@@ -1,0 +1,200 @@
+/* V4: tactile garden stationery, quiet copy and balanced botanical framing. */
+/* Start the stationery hierarchy promptly after the envelope completes. */
+body.go .hero-text > :nth-child(1) { animation-delay:.1s; }
+body.go .hero-text > :nth-child(2) { animation-delay:.25s; }
+body.go .names span:nth-child(1) { animation-delay:.4s; }
+body.go .names span:nth-child(2) { animation-delay:.55s; }
+body.go .names span:nth-child(3) { animation-delay:.7s; }
+body.go .hero-text > .rule { animation-delay:.85s; }
+body.go .hero-text > :nth-child(5) { animation-delay:1s; }
+body.go .hero-text > :nth-child(6) { animation-delay:1.1s; }
+.olive-v4-form .olive-v3-art::before,
+.closing .olive-v3-art::before,
+.evsec .olive-v3-art::before { display: none; }
+.sec.closing { background-position: center; }
+.sec { padding-block: clamp(3.25rem, 8vw, 4.2rem); }
+.h2 { text-wrap: balance; }
+.inv .body, .p, .ev .note { text-wrap: pretty; }
+.inv-in { max-width: 23rem; }
+.inv .nm { margin-block: 1.25rem; line-height: 1.38; }
+.inv .divider { width: min(80%, 16rem); margin-bottom: 1.5rem; }
+.frame { background: radial-gradient(ellipse at 50% 50%, rgba(255,253,245,.32), transparent 75%); }
+.cd { margin-top: 1.1rem; }
+.cd b { font-size: 2rem; color: #423525; }
+.cd span { display: block; margin-top: .3rem; }
+.sec:has(.cd) .sprig.br { right: -2.4rem; bottom: -3.7rem; width: 6rem; opacity: .78; }
+.sec:has(.cd) .frame { padding-bottom: 3rem; }
+.sec:has(.cd) .olive-v3-art::before { display: none; }
+
+/* Arch styling refinement matching user sample 1 and sample 2 */
+.evsec {
+  overflow: visible !important;
+}
+.arch-wrap {
+  position: relative;
+  width: min(100%, 24rem);
+  margin: 0 auto;
+  overflow: visible !important;
+}
+.arch-wrap::before {
+  content: "";
+  position: absolute;
+  top: -1.2rem;
+  left: -1.2rem;
+  width: 8.5rem;
+  height: 10.8rem;
+  background: url('../images/arch-floral-tl.webp?v=3') top left / contain no-repeat;
+  pointer-events: none;
+  z-index: 5;
+  filter: drop-shadow(0 4px 10px rgba(70, 50, 25, .15));
+}
+.arch-wrap::after {
+  content: "";
+  position: absolute;
+  bottom: -1.4rem;
+  right: -1.4rem;
+  width: 9.2rem;
+  height: 13.2rem;
+  background: url('../images/arch-floral-br.webp?v=3') bottom right / contain no-repeat;
+  pointer-events: none;
+  z-index: 5;
+  filter: drop-shadow(0 4px 10px rgba(70, 50, 25, .15));
+}
+.urn { display: none !important; }
+
+.arch {
+  position: relative;
+  width: 100%;
+  margin: 0 auto;
+  padding: 5.2rem 1.4rem 5.6rem;
+  border-radius: 12rem 12rem .8rem .8rem;
+  background: linear-gradient(rgba(252, 248, 240, .96), rgba(246, 238, 226, .98)), url('../images/linen-v2.webp') center / 620px !important;
+  color: #423525 !important;
+  box-shadow: 0 22px 50px -25px rgba(90, 70, 40, .22), inset 0 0 0 1px rgba(186, 155, 115, .28) !important;
+  clip-path: none !important;
+  overflow: visible !important;
+}
+.arch::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 1.5px solid rgba(171, 140, 109, .68) !important;
+  border-radius: 11.6rem 11.6rem .5rem .5rem !important;
+  pointer-events: none;
+}
+.arch::after {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border: 1px solid rgba(171, 140, 109, .32);
+  border-radius: 11.3rem 11.3rem .3rem .3rem;
+  pointer-events: none;
+}
+
+.arch .h2 {
+  padding-inline: .4rem;
+  line-height: 1.35;
+  color: #3d2c19 !important;
+  font-size: 1.65rem !important;
+}
+.arch .eyebrow {
+  color: #8e734e !important;
+  font-weight: 600 !important;
+  letter-spacing: .24em !important;
+}
+.arch .orn::before, .arch .orn::after {
+  background: rgba(171, 140, 109, .5) !important;
+}
+.arch .orn i {
+  border-color: #8e734e !important;
+}
+
+.ev { padding-block: 1.9rem; }
+.ev + .ev { border-top: 1px solid rgba(186, 155, 115, .25) !important; }
+.ev .when {
+  color: #8e734e !important;
+  font-size: .68rem !important;
+  font-weight: 600 !important;
+  letter-spacing: .2em !important;
+}
+.ev h3 {
+  line-height: 1.35;
+  margin-block: .55rem .4rem;
+  color: #3d2c19 !important;
+}
+.ev .time {
+  color: #5a452e !important;
+  font-weight: 600 !important;
+}
+.ev .venue {
+  margin-top: .35rem;
+  color: #5a452e !important;
+}
+.ev .note {
+  line-height: 1.65;
+  margin-top: .65rem;
+  color: #6a553e !important;
+}
+.ev .btns {
+  margin-top: 1.1rem;
+}
+.arch .btn {
+  background: rgba(253, 249, 242, .92) !important;
+  border: 1.5px solid rgba(171, 140, 109, .68) !important;
+  color: #423525 !important;
+  box-shadow: 0 4px 12px -4px rgba(100, 80, 50, .14) !important;
+  font-weight: 600 !important;
+  letter-spacing: .14em !important;
+}
+.arch .btn:hover {
+  background: #f4eae0 !important;
+  border-color: #8e734e !important;
+  color: #3d2c19 !important;
+}
+.arch .btn svg {
+  stroke: #423525 !important;
+}
+
+.btn { min-height: 44px; line-height: 1.3; }
+.music {
+  width: 44px;
+  height: 44px;
+  background: rgba(142, 115, 78, .92) !important;
+  border-color: rgba(250, 246, 238, .45) !important;
+  color: #fcf8f0 !important;
+}
+.skip { min-height: 40px; }
+.choice label { min-height: 48px; border-radius: .35rem; }
+.fld input[type=text], .fld input[type=number], .fld textarea {
+  border-radius: .3rem .3rem 0 0; padding-inline: .6rem;
+  min-height: 48px; background-color: rgba(255,253,246,.28);
+}
+.form .btn:disabled { opacity: .6; cursor: progress; }
+
+/* Closing section warm beige/gold linen */
+.sec.closing {
+  background: linear-gradient(rgba(249, 243, 235, .95), rgba(243, 235, 223, .98)), url('../images/linen-v2.webp') center / 620px !important;
+  color: #423525 !important;
+}
+.closing .mini { width: 5.2rem; margin-bottom: 1.6rem; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .12)) !important; }
+.closing .dua { color: #735936 !important; }
+.closing .line { max-width: 20rem; margin-inline: auto; color: #5a4836 !important; }
+.closing .cn { color: #3d2c19 !important; }
+.closing .orn::before, .closing .orn::after { background: rgba(171, 140, 109, .45) !important; }
+.closing .orn i { border-color: #8e734e !important; }
+
+/* Cover styling: warm beige, no green */
+.cover {
+  background: #f0e8db !important;
+}
+.cover-veil {
+  background: #faf6ee !important;
+}
+
+@media (max-width:380px) {
+  .ev .btns { gap: .6rem; }
+  .ev .btn { padding-inline: .85rem; letter-spacing: .1em; }
+  .arch { padding-inline: 1.15rem; }
+  .arch-wrap::before { width: 7.2rem; height: 9.2rem; top: -.9rem; left: -.9rem; }
+  .arch-wrap::after { width: 7.8rem; height: 11.2rem; bottom: -1.1rem; right: -1.1rem; }
+}
