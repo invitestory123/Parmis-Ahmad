@@ -1,0 +1,14 @@
+{
+  "command": "dev",
+  "root": "F:/parmis",
+  "configFile": null,
+  "mode": "development",
+  "pid": 25644,
+  "startTime": "win32:639315653893986635",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": []
+  }
+}
