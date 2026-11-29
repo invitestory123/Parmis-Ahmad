@@ -102,14 +102,16 @@ window.OLIVE_CONFIG = {
     "guestsLabel": "Number of guests",
     "noteLabel": "Message (optional)",
     "notePlaceholder": "A few words or a wish for the couple",
-    "confirm": "Send RSVP",
-    "sending": "Sending…",
+    "confirm": "Send RSVP via WhatsApp",
+    "sending": "Opening WhatsApp…",
     "thanksYes": "Thank you — we can't wait to celebrate with you.",
     "thanksNo": "Thank you for letting us know. You will be missed.",
     "errName": "Please enter your name",
     "errChoice": "Please choose one",
     "error": "Your reply could not be sent. Please check your connection and try again.",
-    "endpoint": ""
+    "endpoint": "",
+    "whatsapp": "16475549194",
+    "whatsappFormatted": "+1 (647) 554-9194"
   },
   "closing": {
     "dua": "Two hearts, one beautiful journey.",
