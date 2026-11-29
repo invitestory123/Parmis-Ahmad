@@ -1,7 +1,8 @@
 window.OLIVE_CONFIG = {
   "meta": {
     "title": "Parmis & Ahmad — Wedding Invitation",
-    "description": "The pleasure of your company is requested as we joyfully celebrate the Aghd ceremony of Parmis & Ahmad · 30 December 2026."
+    "description": "The pleasure of your company is requested as we joyfully celebrate the Aghd ceremony of Parmis & Ahmad · 30 December 2026.",
+    "image": "assets/images/og-image.jpg"
   },
   "sections": [
     "scratch",
