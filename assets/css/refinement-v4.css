@@ -210,9 +210,21 @@ body {
 }
 .hero-text .eyebrow {
   color: #ad706a !important;
+  font-size: .62rem !important;
+  letter-spacing: .16em !important;
+  line-height: 1.6 !important;
+  max-width: 92%;
+  margin: 0 auto !important;
+  text-align: center !important;
 }
 .hero-text .lead {
   color: #7a504c !important;
+  font-size: .60rem !important;
+  letter-spacing: .14em !important;
+  line-height: 1.6 !important;
+  max-width: 92%;
+  margin: .35rem auto 0 !important;
+  text-align: center !important;
 }
 .hero-text .date, .hero-text .place {
   color: #8c5550 !important;

@@ -1,7 +1,7 @@
 window.OLIVE_CONFIG = {
   "meta": {
     "title": "Parmis & Ahmad — Wedding Invitation",
-    "description": "You are warmly invited to celebrate the wedding of Parmis & Ahmad · 30 December 2026."
+    "description": "The pleasure of your company is requested as we joyfully celebrate the Aghd ceremony of Parmis & Ahmad · 30 December 2026."
   },
   "sections": [
     "scratch",
@@ -15,8 +15,8 @@ window.OLIVE_CONFIG = {
     "skip": "Skip"
   },
   "hero": {
-    "eyebrow": "Together with their families",
-    "lead": "joyfully invite you to celebrate the wedding of",
+    "eyebrow": "The pleasure of your company is requested",
+    "lead": "as we joyfully celebrate the Aghd ceremony of",
     "names": [
       "Parmis",
       "Ahmad"
@@ -28,11 +28,11 @@ window.OLIVE_CONFIG = {
     "lines": [
       {
         "kind": "label",
-        "text": "Together with their families"
+        "text": "The pleasure of your company is requested"
       },
       {
         "kind": "body",
-        "text": "request the pleasure of your company\nat the celebration of their wedding"
+        "text": "as we joyfully celebrate the Aghd ceremony of"
       },
       {
         "kind": "names",
