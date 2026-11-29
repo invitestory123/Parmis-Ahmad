@@ -1,6 +1,6 @@
 window.OLIVE_CONFIG = {
   "meta": {
-    "title": "Parmis & Ahmad — Wedding Invitation",
+    "title": "Parmis & Ahmad — Aghd Ceremony Invitation",
     "description": "The pleasure of your company is requested as we joyfully celebrate the Aghd ceremony of Parmis & Ahmad · 30 December 2026.",
     "image": "assets/images/og-image.jpg"
   },
@@ -53,7 +53,7 @@ window.OLIVE_CONFIG = {
     "eyebrow": "The most special day",
     "heading": "Save the Date",
     "note": "Scratch the card to reveal the date",
-    "kicker": "The Wedding of Parmis & Ahmad",
+    "kicker": "Aghd Ceremony of Parmis & Ahmad",
     "day": "Wednesday",
     "date": "30 December 2026",
     "time": "2:00 PM Sharp · Star Nation",
@@ -78,7 +78,7 @@ window.OLIVE_CONFIG = {
     "calendarLabel": "Add to calendar",
     "items": [
       {
-        "label": "Wedding Ceremony & Reception",
+        "label": "Aghd Ceremony & Reception",
         "day": "Wednesday",
         "date": "30 December 2026",
         "time": "2:00 PM Sharp",
@@ -87,7 +87,7 @@ window.OLIVE_CONFIG = {
         "start": "2026-12-30T14:00:00-05:00",
         "end": "2026-12-30T23:00:00-05:00",
         "mapUrl": "https://www.google.com/maps/search/?api=1&query=Star+Nation%2C+9737+Yonge+St+Unit+110%2C+Richmond+Hill%2C+ON+L4C+8S7",
-        "note": "The wedding ceremony, followed by dinner and celebration."
+        "note": "The Aghd ceremony, followed by dinner and celebration."
       }
     ]
   },
