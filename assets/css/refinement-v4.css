@@ -183,12 +183,164 @@ body.go .hero-text > :nth-child(6) { animation-delay:1.1s; }
 .closing .orn::before, .closing .orn::after { background: rgba(171, 140, 109, .45) !important; }
 .closing .orn i { border-color: #8e734e !important; }
 
-/* Cover styling: warm beige, no green */
+/* Cover styling: warm blush-beige, no green */
 .cover {
-  background: #f0e8db !important;
+  background: #f5ebe8 !important;
 }
 .cover-veil {
-  background: #faf6ee !important;
+  background: #fcf5f4 !important;
+}
+
+/* Whole page blush-pink palette */
+body {
+  background: linear-gradient(rgba(247, 237, 234, .65), rgba(247, 237, 234, .65)), #f2e5e1 url(../images/linen-v2.webp) center / 640px !important;
+}
+
+.page {
+  background: linear-gradient(rgba(254, 250, 249, .82), rgba(254, 250, 249, .82)), url(../images/linen-v2.webp) center top / 640px !important;
+  box-shadow: 0 0 60px -20px rgba(160, 100, 95, .25) !important;
+}
+
+.sec.alt {
+  background: linear-gradient(rgba(252, 244, 242, .78), rgba(252, 244, 242, .78)), url('../images/linen2-v2.webp') center / 560px !important;
+}
+
+.hero-text > .rule {
+  background: linear-gradient(90deg, transparent, rgba(214, 158, 154, .75), transparent) !important;
+}
+.hero-text .eyebrow {
+  color: #ad706a !important;
+}
+.hero-text .lead {
+  color: #7a504c !important;
+}
+.hero-text .date, .hero-text .place {
+  color: #8c5550 !important;
+}
+
+/* Buttons: blush rose border & hover */
+.btn {
+  border: 1.5px solid rgba(214, 158, 154, .65) !important;
+  color: #4a2d2a !important;
+  background: rgba(255, 252, 251, .92) !important;
+}
+.btn:hover {
+  background: rgba(239, 185, 183, .25) !important;
+  border-color: #b36e69 !important;
+  color: #381f1d !important;
+}
+.btn.solid {
+  background: linear-gradient(135deg, #c98580, #b06964) !important;
+  border-color: #a8625d !important;
+  color: #fff !important;
+}
+.btn.solid:hover {
+  background: linear-gradient(135deg, #b06964, #96534e) !important;
+}
+
+/* Countdown: blush frame & rose accents */
+.sec:has(.cd) .frame {
+  background: radial-gradient(ellipse at 50% 50%, rgba(255, 238, 235, .6), transparent 75%) !important;
+}
+.cd b {
+  color: #4a2d2a !important;
+}
+.cd span {
+  color: #9d6460 !important;
+}
+
+/* Arch: blush rose frame & ornamentation */
+.arch {
+  background: linear-gradient(rgba(255, 251, 250, .97), rgba(251, 243, 241, .98)), url('../images/linen-v2.webp') center / 620px !important;
+  box-shadow: 0 22px 50px -25px rgba(140, 90, 85, .22), inset 0 0 0 1px rgba(214, 158, 154, .38) !important;
+}
+.arch::before {
+  border-color: rgba(214, 158, 154, .7) !important;
+}
+.arch::after {
+  border-color: rgba(214, 158, 154, .35) !important;
+}
+.arch .eyebrow {
+  color: #ad706a !important;
+}
+.arch .orn::before, .arch .orn::after {
+  background: rgba(214, 158, 154, .55) !important;
+}
+.arch .orn i {
+  border-color: #b36e69 !important;
+}
+.ev .when {
+  color: #ad706a !important;
+}
+.ev .time, .ev .venue {
+  color: #633a36 !important;
+}
+.ev .note {
+  color: #754b47 !important;
+}
+.ev + .ev {
+  border-top-color: rgba(214, 158, 154, .28) !important;
+}
+.arch .btn {
+  background: rgba(255, 252, 251, .94) !important;
+  border: 1.5px solid rgba(214, 158, 154, .68) !important;
+  color: #4a2d2a !important;
+}
+.arch .btn:hover {
+  background: #fbeefd !important;
+  border-color: #b36e69 !important;
+}
+
+/* Scratch card: flower blush pink palette matching floral roses */
+.scratch {
+  border: 1px solid rgba(214, 158, 154, .55) !important;
+  box-shadow: 0 14px 32px -16px rgba(140, 90, 85, .32) !important;
+  background: linear-gradient(135deg, rgba(255, 252, 251, .97), rgba(252, 243, 241, .98)) !important;
+}
+.scratch .k {
+  color: #a46d61 !important;
+}
+.scratch .d {
+  color: #4a2d28 !important;
+}
+.scratch .dd {
+  color: #7a544d !important;
+}
+.scratch .t {
+  color: #94685f !important;
+}
+
+/* Floating Music Button */
+.music {
+  background: rgba(179, 110, 105, .92) !important;
+  border-color: rgba(254, 242, 240, .45) !important;
+}
+
+/* Closing Section */
+.sec.closing {
+  background: linear-gradient(rgba(254, 248, 247, .96), rgba(250, 239, 237, .98)), url('../images/linen-v2.webp') center / 620px !important;
+  color: #4a2d2a !important;
+}
+.closing .dua {
+  color: #9d6460 !important;
+}
+.closing .line {
+  color: #6e4642 !important;
+}
+.closing .cn {
+  color: #3d211e !important;
+}
+.closing .orn::before, .closing .orn::after {
+  background: rgba(214, 158, 154, .5) !important;
+}
+.closing .orn i {
+  border-color: #b36e69 !important;
+}
+
+/* Collection Signature */
+.collection-signature {
+  --signature-ink: #754b47 !important;
+  --signature-paper: #fbf3f1 !important;
 }
 
 @media (max-width:380px) {

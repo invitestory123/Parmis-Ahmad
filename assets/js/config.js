@@ -4,7 +4,6 @@ window.OLIVE_CONFIG = {
     "description": "You are warmly invited to celebrate the wedding of Parmis & Ahmad · 30 December 2026."
   },
   "sections": [
-    "invitation",
     "scratch",
     "countdown",
     "events",
