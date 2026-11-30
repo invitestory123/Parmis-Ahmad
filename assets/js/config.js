@@ -92,7 +92,7 @@ window.OLIVE_CONFIG = {
     ]
   },
   "rsvp": {
-    "eyebrow": "Kindly respond by 15 December 2026",
+    "eyebrow": "Kindly RSVP by December 10, 2026",
     "heading": "Confirm Your Presence",
     "nameLabel": "Full name",
     "namePlaceholder": "Your name",

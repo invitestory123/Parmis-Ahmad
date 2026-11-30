@@ -31,18 +31,8 @@
       sendBtn.innerHTML = waSvg + `<span>${cfg.confirm || 'Send RSVP via WhatsApp'}</span>`;
     }
 
-    // Add direct WhatsApp contact option below form
-    if (!form.querySelector('.rsvp-wa-direct-wrap')) {
-      const directWrap = document.createElement('div');
-      directWrap.className = 'rsvp-wa-direct-wrap';
-      directWrap.innerHTML = `
-        <a href="https://wa.me/${waPhone}?text=${encodeURIComponent("Hello! I would like to RSVP for Parmis & Ahmad's Aghd Ceremony.")}" target="_blank" rel="noopener" class="rsvp-wa-direct-link">
-          <svg class="wa-icon-sm" viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true" style="margin-right:5px;vertical-align:-2px;"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c4.55 0 8.24 3.7 8.24 8.24 0 2.2-.86 4.28-2.42 5.84a8.18 8.18 0 0 1-5.82 2.41h-.01c-1.42 0-2.82-.37-4.06-1.07l-.29-.17-3.02.79.81-2.94-.19-.3a8.196 8.196 0 0 1-1.25-4.32c0-4.54 3.69-8.24 8.24-8.24z"/></svg>
-          <span>Or message on WhatsApp: ${waDisplay}</span>
-        </a>
-      `;
-      form.appendChild(directWrap);
-    }
+    // Remove any direct message pill if present
+    form.querySelector('.rsvp-wa-direct-wrap')?.remove();
 
     // Capture submit event to validate and open WhatsApp with structured RSVP
     form.addEventListener('submit', (e) => {
